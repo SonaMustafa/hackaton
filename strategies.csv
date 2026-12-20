@@ -1,0 +1,7 @@
+action_id,name,energy_add_kwh,saving_kwh_per_hour,tradeoff,sector_id
+A1,Tədqiqat laboratoriyasını dayandır,0,20,Elmi fəaliyyət dayanır,HAB-01
+A2,Logistikanı məhdudlaşdır,0,15,Daşınma zəifləyir,HAB-01
+A3,İstixananı qənaət rejiminə keçir,0,15,Qida istehsalı azalır,AGR-05
+A4,Yaşayışda qənaət rejimi,0,10,Komfort azalır,HAB-01
+A5,Ehtiyat batareyanı aktivləşdir,300,0,Ehtiyat batareya istifadə olunur,PWR-03
+A6,Günəş panellərini bərpa et,0,25,Texniki müdaxilə tələb olunur,PWR-03

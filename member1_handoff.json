@@ -1,0 +1,78 @@
+{
+  "valid": 1400,
+  "removed": 100,
+  "reasons": {
+    "empty_or_col_mismatch": 10,
+    "duplicate": 40,
+    "missing_id": 0,
+    "bad_timestamp": 10,
+    "bad_value": 10,
+    "unknown_sector": 10,
+    "metric_unit_mismatch": 5,
+    "out_of_range": 15
+  },
+  "sector_summary_exact": {
+    "OXY-02": {
+      "count": 280,
+      "min": 0.0,
+      "max": 50.0,
+      "mean": 35.15964285714286
+    },
+    "PWR-03": {
+      "count": 280,
+      "min": 0.0,
+      "max": 36.0,
+      "mean": 22.931785714285713
+    },
+    "H2O-04": {
+      "count": 280,
+      "min": 0.0,
+      "max": 69.0,
+      "mean": 53.78
+    },
+    "AGR-05": {
+      "count": 280,
+      "min": 0.0,
+      "max": 83.0,
+      "mean": 66.95214285714285
+    },
+    "HAB-01": {
+      "count": 280,
+      "min": 10.2,
+      "max": 34.0,
+      "mean": 22.51
+    }
+  },
+  "sector_summary_display": {
+    "OXY-02": {
+      "count": 280,
+      "min": 0.0,
+      "max": 50.0,
+      "mean": 35.16
+    },
+    "PWR-03": {
+      "count": 280,
+      "min": 0.0,
+      "max": 36.0,
+      "mean": 22.93
+    },
+    "H2O-04": {
+      "count": 280,
+      "min": 0.0,
+      "max": 69.0,
+      "mean": 53.78
+    },
+    "AGR-05": {
+      "count": 280,
+      "min": 0.0,
+      "max": 83.0,
+      "mean": 66.95
+    },
+    "HAB-01": {
+      "count": 280,
+      "min": 10.2,
+      "max": 34.0,
+      "mean": 22.51
+    }
+  }
+}

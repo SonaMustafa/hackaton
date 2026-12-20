@@ -1,0 +1,6 @@
+sector_id,name,population,priority
+HAB-01,Habitat,180,1
+OXY-02,Oxygen Station,15,1
+PWR-03,Power Station,20,1
+H2O-04,Hydro Station,10,2
+AGR-05,Greenhouse,15,3

@@ -1,0 +1,5 @@
+resource_id,resource,sector_id,capacity,available,consumption,unit
+R001,oxygen,OXY-02,10000,3800,200,L
+R002,energy,PWR-03,5000,1200,180,kWh
+R003,water,H2O-04,20000,11400,300,L
+R004,food,AGR-05,2000,1420,25,kg
