@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="utf-8" />
+  <title>ARES-01 Missiya Hesabatı</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; color: #1f2937; background: #f9fafb; }
+    h1, h2 { color: #111827; }
+    .cards { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
+    .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 14px 18px; min-width: 170px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; margin-bottom: 22px; }
+    th, td { border: 1px solid #e5e7eb; padding: 8px 10px; text-align: left; font-size: 14px; }
+    th { background: #f3f4f6; }
+  </style>
+</head>
+<body>
+  <h1>ARES-01 Koloniya Bərpa Hesabatı</h1>
+  <div class="cards">
+    <div class="card"><div>Komanda</div><strong>ARES-01-Komanda</strong></div>
+    <div class="card"><div>Əhali</div><strong>240</strong></div>
+    <div class="card"><div>Etibarlı qeyd</div><strong>1400</strong></div>
+    <div class="card"><div>Atılan qeyd</div><strong>100</strong></div>
+    <div class="card"><div>Koloniya müddəti</div><strong>12.50 saat</strong></div>
+    <div class="card"><div>Status</div><strong>STABILIZED</strong></div>
+  </div>
+
+  <h2>1. Verilənlərin keyfiyyəti və sektor statistikası</h2>
+  <table>
+    <thead><tr><th>Atılma səbəbi</th><th>Say</th></tr></thead>
+    <tbody><tr><td>empty_or_col_mismatch</td><td>10</td></tr>
+<tr><td>duplicate</td><td>40</td></tr>
+<tr><td>missing_id</td><td>0</td></tr>
+<tr><td>bad_timestamp</td><td>10</td></tr>
+<tr><td>bad_value</td><td>10</td></tr>
+<tr><td>unknown_sector</td><td>10</td></tr>
+<tr><td>metric_unit_mismatch</td><td>5</td></tr>
+<tr><td>out_of_range</td><td>15</td></tr></tbody>
+  </table>
+  <table>
+    <thead><tr><th>Sektor</th><th>Say</th><th>Min</th><th>Maks</th><th>Orta</th></tr></thead>
+    <tbody><tr><td>OXY-02</td><td>280</td><td>0.0</td><td>50.0</td><td>35.16</td></tr>
+<tr><td>PWR-03</td><td>280</td><td>0.0</td><td>36.0</td><td>22.93</td></tr>
+<tr><td>H2O-04</td><td>280</td><td>0.0</td><td>69.0</td><td>53.78</td></tr>
+<tr><td>AGR-05</td><td>280</td><td>0.0</td><td>83.0</td><td>66.95</td></tr>
+<tr><td>HAB-01</td><td>280</td><td>10.2</td><td>34.0</td><td>22.51</td></tr></tbody>
+  </table>
+
+  <h2>2. Resurs analizi</h2>
+  <table>
+    <thead><tr><th>Resurs</th><th>Sektor</th><th>Cari / Tutum</th><th>%</th><th>İstehlak</th><th>Qalan saat</th><th>Risk</th></tr></thead>
+    <tbody><tr><td>oxygen</td><td>OXY-02</td><td>3800.00 / 10000.00 L</td><td>38.00%</td><td>200.00</td><td>19.00</td><td><strong>MONITOR</strong></td></tr>
+<tr><td>energy</td><td>PWR-03</td><td>1200.00 / 5000.00 kWh</td><td>24.00%</td><td>180.00</td><td>6.67</td><td><strong>WARNING</strong></td></tr>
+<tr><td>water</td><td>H2O-04</td><td>11400.00 / 20000.00 L</td><td>57.00%</td><td>300.00</td><td>38.00</td><td><strong>STABLE</strong></td></tr>
+<tr><td>food</td><td>AGR-05</td><td>1420.00 / 2000.00 kg</td><td>71.00%</td><td>25.00</td><td>56.80</td><td><strong>STABLE</strong></td></tr></tbody>
+  </table>
+
+  <h2>3. Strategiya və əvvəl / sonra müqayisəsi</h2>
+  <p>
+    Enerji (Əvvəl → Sonra): <strong>1200.00 → 1500.00 kWh</strong> |
+    İstehlak: <strong>180.00 → 120.00 kWh/saat</strong> |
+    Enerji saatı: <strong>6.67 → 12.50</strong>
+  </p>
+  <table>
+    <thead><tr><th>Kod</th><th>Tədbir</th><th>Təsir</th><th>Mənfi tərəf</th></tr></thead>
+    <tbody><tr><td>A5</td><td>Ehtiyat batareyanı aktivləşdir</td><td>+300.00 kWh / -0.00 kWh/saat</td><td>Ehtiyat batareya istifadə olunur</td></tr>
+<tr><td>A6</td><td>Günəş panellərini bərpa et</td><td>+0.00 kWh / -25.00 kWh/saat</td><td>Texniki müdaxilə tələb olunur</td></tr>
+<tr><td>A1</td><td>Tədqiqat laboratoriyasını dayandır</td><td>+0.00 kWh / -20.00 kWh/saat</td><td>Elmi fəaliyyət dayanır</td></tr>
+<tr><td>A2</td><td>Logistikanı məhdudlaşdır</td><td>+0.00 kWh / -15.00 kWh/saat</td><td>Daşınma zəifləyir</td></tr></tbody>
+  </table>
+
+  <h2>4. Test nəticələri</h2>
+  <table>
+    <thead><tr><th>Ssenari</th><th>Status</th><th>Detal</th></tr></thead>
+    <tbody><tr><td>Sıfır istehlak</td><td>KEÇDİ</td><td>saat=None, risk=STABLE</td></tr>
+<tr><td>Sərhəd dəyərləri</td><td>KEÇDİ</td><td>0 -&gt; CRITICAL, 6 -&gt; WARNING</td></tr>
+<tr><td>Təkrar kod yoxlaması</td><td>KEÇDİ</td><td>Maksimum 4 fərqli tədbir seçilə bilər.</td></tr>
+<tr><td>Etibarsız kod yoxlaması</td><td>KEÇDİ</td><td>Etibarsız tədbir kodu: A99</td></tr>
+<tr><td>Çatışmayan fayl yoxlaması</td><td>KEÇDİ</td><td>FileNotFoundError tutuldu</td></tr></tbody>
+  </table>
+</body>
+</html>

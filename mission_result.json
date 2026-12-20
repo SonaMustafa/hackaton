@@ -1,0 +1,17 @@
+{
+  "team": "ARES-01-Komanda",
+  "valid": 1400,
+  "removed": 100,
+  "action_ids": [
+    "A5",
+    "A6",
+    "A1",
+    "A2"
+  ],
+  "energy_remaining": 1500.0,
+  "energy_percent": 30.0,
+  "consumption": 120.0,
+  "hours_remaining": 12.5,
+  "colony_hours": 12.5,
+  "mission_status": "STABILIZED"
+}
